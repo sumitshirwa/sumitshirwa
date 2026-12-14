@@ -16,15 +16,9 @@
 ![](https://streak-stats.demolab.com/?user=sumitshirwa&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=sumitshirwa&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=sumitshirwa&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-[![](https://komarev.com/ghpvc/?username=sumitshirwa&icon=5&color=0)](https://visitcount.itsvg.in)
-
 
 
 ![snake gif](https://github.com/sumitshirwa/sumitshirwa/blob/output/github-snake-dark.svg)
