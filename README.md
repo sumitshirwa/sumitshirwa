@@ -21,6 +21,10 @@
 ---
 [![](https://komarev.com/ghpvc/?username=sumitshirwa&icon=5&color=0)](https://visitcount.itsvg.in)
 
+
+
+![snake gif](https://github.com/sumitshirwa/sumitshirwa  /blob/output/github-snake-dark.svg)
+
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 <!--
 **sumitshirwa/sumitshirwa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
