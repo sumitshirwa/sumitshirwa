@@ -4,7 +4,7 @@
 
  
 ## 🌐 Socials:
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-black?logo=vercel&logoColor=white)](https://portfolio-five-bay-3kgman3jvk.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-black?logo=vercel&logoColor=white)](https://portfolio-five-bay-3kgman3jvk.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sumit-shirwa)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sumitshirwa786@gmail.com)
 
