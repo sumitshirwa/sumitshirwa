@@ -23,7 +23,7 @@
 
 
 
-![snake gif](https://github.com/sumitshirwa/sumitshirwa  /blob/output/github-snake-dark.svg)
+![snake gif](https://github.com/sumitshirwa/sumitshirwa/blob/output/github-snake-dark.svg)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 <!--
